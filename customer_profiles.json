@@ -1,0 +1,75 @@
+{
+    "1": {
+        "customer_id": 101,
+        "name": "John Doe",
+        "age": 30,
+        "income": 50000,
+        "credit_score": 700,
+        "risk_level": "medium",
+        "risk_score": 0.5
+    },
+    "2": {
+        "customer_id": 102,
+        "name": "Jane Smith",
+        "age": 25,
+        "income": 60000,
+        "credit_score": 650,
+        "risk_level": "low",
+        "risk_score": 0.2
+    },
+    "3": {
+        "customer_id": 103,
+        "name": "Alice Johnson",
+        "age": 28,
+        "income": 55000,
+        "credit_score": 720,
+        "risk_level": "medium",
+        "risk_score": 0.5
+    },
+    "4": {
+        "customer_id": 104,
+        "name": "Bob Brown",
+        "age": 35,
+        "income": 70000,
+        "credit_score": 680,
+        "risk_level": "low",
+        "risk_score": 0.2
+    },
+    "5": {
+        "customer_id": 105,
+        "name": "Charlie Davis",
+        "age": 32,
+        "income": 65000,
+        "credit_score": 710,
+        "risk_level": "medium",
+        "risk_score": 0.5
+    },
+    "6": {
+        "customer_id": 106,
+        "name": "Diana Evans",
+        "age": 29,
+        "income": 58000,
+        "credit_score": 690,
+        "risk_level": "low",
+        "risk_score": 0.2       
+    },
+    "7": {
+        "customer_id": 107,
+        "name": "Ethan Foster",
+        "age": 31,
+        "income": 62000,
+        "credit_score": 730,
+        "risk_level": "medium",
+        "risk_score": 0.5
+    },
+    "8": {
+        "customer_id": 108,
+        "name": "Fiona Green",
+        "age": 27,
+        "income": 54000,
+        "credit_score": 660,
+        "risk_level": "high",
+        "risk_score": 0.8
+    }
+
+}
